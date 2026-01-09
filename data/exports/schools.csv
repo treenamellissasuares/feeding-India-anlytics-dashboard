@@ -1,0 +1,51 @@
+school_id,school_name,district,enrolled
+1,School_001,Gurgaon,364
+2,School_002,Gurgaon,182
+3,School_003,Ghaziabad,292
+4,School_004,Noida,484
+5,School_005,East Delhi,120
+6,School_006,Ghaziabad,204
+7,School_007,Gurgaon,389
+8,School_008,Noida,423
+9,School_009,West Delhi,364
+10,School_010,East Delhi,435
+11,School_011,East Delhi,477
+12,School_012,Gurgaon,461
+13,School_013,West Delhi,351
+14,School_014,Gurgaon,208
+15,School_015,Ghaziabad,190
+16,School_016,Ghaziabad,132
+17,School_017,Gurgaon,455
+18,School_018,West Delhi,471
+19,School_019,East Delhi,190
+20,School_020,Noida,405
+21,School_021,West Delhi,469
+22,School_022,West Delhi,195
+23,School_023,West Delhi,141
+24,School_024,East Delhi,153
+25,School_025,Gurgaon,223
+26,School_026,Ghaziabad,191
+27,School_027,Gurgaon,344
+28,School_028,Ghaziabad,366
+29,School_029,Noida,370
+30,School_030,West Delhi,128
+31,School_031,Gurgaon,487
+32,School_032,Ghaziabad,429
+33,School_033,West Delhi,359
+34,School_034,Noida,404
+35,School_035,East Delhi,461
+36,School_036,Noida,298
+37,School_037,Ghaziabad,247
+38,School_038,East Delhi,356
+39,School_039,West Delhi,245
+40,School_040,Gurgaon,195
+41,School_041,West Delhi,105
+42,School_042,West Delhi,329
+43,School_043,East Delhi,168
+44,School_044,Gurgaon,118
+45,School_045,East Delhi,240
+46,School_046,Ghaziabad,183
+47,School_047,Noida,105
+48,School_048,Gurgaon,141
+49,School_049,Gurgaon,489
+50,School_050,East Delhi,135
